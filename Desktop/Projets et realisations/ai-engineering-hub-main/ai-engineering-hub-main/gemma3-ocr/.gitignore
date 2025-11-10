@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# PaddleOCR cache
+.paddleocr/
+inference/
+
+# Virtual environments
+mon_env/
+llm_environnement/
+police_env/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Test files
+test ocr/
+assets/
+
+# Database
+*.db
+*.sqlite
+
+# Model files (too large)
+*.h5
+*.keras
+*.pkl
+*.onnx
+*.tar.gz
+*.safetensors
+
+# Data files
+*.csv
+*.json
+*.xlsx
+*.xls
+
+# Images (except logo)
+*.jpg
+*.jpeg
+*.png
+!accel logo.png
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Temporary files
+*.tmp
+~*
+
+# Flask instance
+instance/
+
+# Streamlit
+streamlit-app/
